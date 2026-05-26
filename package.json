@@ -1,0 +1,24 @@
+{
+  "name": "obsidian-word-cloud-plugin",
+  "version": "0.1.0",
+  "description": "Obsidian plugin that renders a word cloud from your vault",
+  "main": "main.js",
+  "scripts": {
+    "dev": "node esbuild.config.mjs",
+    "build": "node esbuild.config.mjs production"
+  },
+  "keywords": ["obsidian", "word-cloud", "plugin"],
+  "author": "Matthew",
+  "license": "MIT",
+  "devDependencies": {
+    "@types/node": "^20.0.0",
+    "builtin-modules": "^3.3.0",
+    "esbuild": "^0.20.0",
+    "obsidian": "latest",
+    "tslib": "^2.6.0",
+    "typescript": "^5.3.0"
+  },
+  "dependencies": {
+    "wordcloud": "^1.2.2"
+  }
+}

@@ -1,0 +1,10 @@
+{
+  "id": "obsidian-word-cloud",
+  "name": "Word Cloud",
+  "version": "0.1.0",
+  "minAppVersion": "1.0.0",
+  "description": "Scan your vault and render a word cloud — see what your notes are really about.",
+  "author": "Matthew",
+  "authorUrl": "",
+  "isDesktopOnly": false
+}
